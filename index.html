@@ -1,39 +1,39 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=yes, viewport-fit=cover">
-<title>Q弹 2048 · 动态皮肤 · 难度与存档</title>
-<style>
-  *{box-sizing:border-box;margin:0;padding:0;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
-  :root{
-    --board-edge:#8c5e3c;--board-grad:linear-gradient(145deg,#c99b76,#a97752);
-    --cell-bg:rgba(255,248,240,.3);--cell-inset:rgba(90,55,30,.2);
-    --header-bg:rgba(255,248,240,.86);--header-shadow:rgba(120,75,45,.28);
-    --text:#5a3f2c;--text-sub:#9a7660;
-    --btn-bg:#fff6ec;--btn-text:#8a6450;--btn-shadow:#d3ae93;
-    --tool-bg:#fff6ec;
-    --overlay-bg:rgba(246,232,220,.88);--overlay-text:#5a3f2c;
-    --toast-bg:rgba(90,60,40,.9);--toast-text:#fff6ec;
+<！doctype 超文本标记语言>
+<超文本标记语言 朗="zh-CN">超文本标记语言 朗="zh-CN">
+<头>
+<元 字符集="UTF-8">
+<元 姓名="视口" 内容="宽度=设备宽度，初始比例=1.0，最大比例=3.0，用户可缩放=是，视口适合=覆盖">
+<标题>弹 2048 · 动态皮肤 · 难度与存档</标题>
+<风格>
+  *{箱体尺寸:边框框;边缘:0;填充:0;用户选择:无;-webkit-user-select:无;-webkit-tap-highlight-color:透明的}
+:根{
+    --板边:#8c5e3c;--板级:线性梯度(145deg,#c99b76,#a97752);
+--cell-bg:RGBA(255，248，240，.3)；--cell-inset:RGBA(90，55，30，.2)；
+--header-bg:RGBA(255,248,240,.86);--header-shadow:RGBA(120,75,45,.28); 没有任何其他信息.
+--text：#5a3f2c；--text-sub：#9a7660；
+现在,我们可以看到一个新的世界.
+--tool-bg：#fff6ec；
+    --overlay-bg:RGBA(246,232,220,.88);--overlay-text:#5a3f2c;
+    --Toast-bg:RGBA(90,60,40,.9);--Toast-Text:#fff6ec;
   }
-  body[data-theme="mint"]{
-    --board-edge:#5fae95;--board-grad:linear-gradient(145deg,rgba(160,220,200,.6),rgba(95,175,150,.6));
-    --cell-bg:rgba(255,255,255,.28);--cell-inset:rgba(30,90,70,.18);
-    --header-bg:rgba(245,255,251,.82);--header-shadow:rgba(40,110,90,.25);
+  身体[数据主题="薄荷"]{
+    --板边:#5fae95;--板级:线性梯度(145deg,RGBA(160,220,200,.6),RGBA(95,175,150,.6));
+    --cell-bg:RGBA(255,255,255,.28);--cell-inset:RGBA(30,90,70,.18);
+    --header-bg:RGBA(245,255,251,.82);--header-shadow:RGBA(40,110,90,.25);
     --text:#2f5b4c;--text-sub:#6f9e8c;
-    --btn-bg:#f2fffa;--btn-text:#4a8270;--btn-shadow:#9bcdbb;
+    --btn-bg:#f2fffa;--btn-text:#4a8270;--btn-阴影:#9bcdbb;
     --tool-bg:#f2fffa;
-    --overlay-bg:rgba(225,246,239,.88);--overlay-text:#2f5b4c;
-    --toast-bg:rgba(40,90,75,.9);--toast-text:#eafff7;
+    --overlay-bg:RGBA(225,246,239,.88);--overlay-text:#2f5b4c;
+    --Toast-bg:RGBA(40,90,75,.9);--Toast-Text:#eafff7;
   }
-  body[data-theme="berry"]{
-    --board-edge:#7d589c;--board-grad:linear-gradient(145deg,rgba(180,145,210,.6),rgba(115,80,150,.6));
-    --cell-bg:rgba(255,250,255,.28);--cell-inset:rgba(70,40,100,.18);
-    --header-bg:rgba(255,250,255,.82);--header-shadow:rgba(100,65,135,.25);
+  身体[数据主题="berry"]{
+    --板边:#7d589c;--板级:线性梯度(145deg,RGBA(180,145,210,.6),RGBA(115,80,150,.6));
+    --cell-bg:RGBA(255,250,255,.28);--cell-inset:RGBA(70,40,100,.18);
+    --header-bg:RGBA(255,250,255,.82);--header-shadow:RGBA(100,65,135,.25);
     --text:#4e3568;--text-sub:#8f76a8;
-    --btn-bg:#fcf7ff;--btn-text:#725a8e;--btn-shadow:#b9a4cf;
+    --btn-bg:#fcf7ff;--btn-text:#725a8e;--btn-阴影:#b9a4cf;
     --tool-bg:#fcf7ff;
-    --overlay-bg:rgba(240,228,248,.88);--overlay-text:#4e3568;
+    --overlay-bg:RGBA(240,228,248,.88);--overlay-text:#4e3568;
     --toast-bg:rgba(80,55,110,.9);--toast-text:#f8f0ff;
   }
   body[data-theme="matcha"]{
